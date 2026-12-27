@@ -13,10 +13,6 @@
         "source": "https://github.com/hitechcloudvn/hitechcloud-rdap-laravel",
         "docs": "https://developers.hitechcloud.vn/sdk"
     },
-    "repositories": [
-        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-rdap-sdk"},
-        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
-    ],
     "require": {
         "php": "^8.2",
         "hitechcloud/rdap-sdk": "^0.1",

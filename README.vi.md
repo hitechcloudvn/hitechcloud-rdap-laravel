@@ -8,15 +8,7 @@ Yêu cầu: PHP 8.2+, Laravel 10, 11 hoặc 12 (khuyên dùng Laravel 12: bản 
 
 ## Cài đặt
 
-Khi gói chưa lên Packagist, thêm repositories vào `composer.json` của ứng dụng:
-
-```json
-"repositories": [
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-rdap-laravel"},
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-rdap-sdk"},
-    {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
-]
-```
+Gói có trên [Packagist](https://packagist.org/packages/hitechcloud/rdap-laravel), Laravel tự nhận (auto-discovery):
 
 ```bash
 composer require hitechcloud/rdap-laravel:^0.1
