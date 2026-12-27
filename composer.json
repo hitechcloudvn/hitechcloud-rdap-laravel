@@ -1,0 +1,57 @@
+{
+    "name": "hitechcloud/rdap-laravel",
+    "description": "Laravel integration for the HiTechCloud RDAP SDK",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["hitechcloud", "rdap", "laravel", "sdk"],
+    "homepage": "https://developers.hitechcloud.vn/sdk",
+    "authors": [
+        {"name": "HiTechCloud", "email": "support@hitechcloud.vn"}
+    ],
+    "support": {
+        "issues": "https://github.com/hitechcloudvn/hitechcloud-rdap-laravel/issues",
+        "source": "https://github.com/hitechcloudvn/hitechcloud-rdap-laravel",
+        "docs": "https://developers.hitechcloud.vn/sdk"
+    },
+    "repositories": [
+        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-rdap-sdk"},
+        {"type": "vcs", "url": "https://github.com/hitechcloudvn/hitechcloud-laravel-core"}
+    ],
+    "require": {
+        "php": "^8.2",
+        "hitechcloud/rdap-sdk": "^0.1",
+        "hitechcloud/laravel-core": "^0.1",
+        "illuminate/console": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/http": "^10.0 || ^11.0 || ^12.0",
+        "illuminate/support": "^10.0 || ^11.0 || ^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0",
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\Rdap\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "HiTechCloud\\Laravel\\Rdap\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "HiTechCloud\\Laravel\\Rdap\\RdapServiceProvider"
+            ],
+            "aliases": {
+                "HiTechCloudRdap": "HiTechCloud\\Laravel\\Rdap\\Facades\\Rdap"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
